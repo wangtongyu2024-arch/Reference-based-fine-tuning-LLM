@@ -27,7 +27,7 @@ A complete pipeline for converting academic PDF papers into training data for fi
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/pdf-to-qwen-pipeline.git
+git clone https://github.com/Seventy-eight-plus-thirteen/pdf-to-qwen-pipeline.git
 cd pdf-to-qwen-pipeline
 
 # Create virtual environment
@@ -242,3 +242,4 @@ For questions or suggestions, please open an issue or contact the maintainer.
 ---
 
 **Happy Fine-tuning! 🚀**
+
